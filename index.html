@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Főoldal</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=MonteCarlo&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="kezdolap"></div>
+<nav class="navbar">
+    <div class="nav-links">
+        <a href="#kezdolap">Kezdőlap</a>
+        <a href="#leiras">Leírás</a>
+        <a href="#elhelyezkedes">Elhelyezkedés</a>
+        <a href="#galeria">Galéria</a>
+        <a href="#velemenyek">Vélemények</a>
+        <a href="booking.html" class="booking-btn">Foglalj!</a>
+    </div>
+</nav>
+    <div class="grid-layout">
+        <div class="hero">
+            <div class="hero-image">
+                <img src="hompage images\lake-balaton-hungary-freshwater-lake-sunset-body-of-water-5120x2160-7463.jpg" alt="Egy kép a vízpartról">
+                <div class="hero-box">
+                    <h1>Ide Menjünk!</h1>
+                    <a href="booking.html" class="hero-button">Foglalj!</a>
+                </div>
+            </div>
+
+        </div>
+        <div class="description" id="leiras">
+            <h2>Leírás</h2>
+            <p>Placeholder text</p>
+            <ul class="amenities-list">
+    <li>
+        <span class="amenity-icon"><i data-lucide="wifi"></i></span>
+        <span>Wi-Fi</span>
+    </li>
+    <li>
+        <span class="amenity-icon"><i data-lucide="thermometer-snowflake"></i></span>
+        <span>Klíma</span>
+    </li>
+    <li>
+        <span class="amenity-icon"><i data-lucide="car-front"></i></span>
+        <span>Parkoló</span>
+    </li>
+    <li>
+        <span class="amenity-icon"><i data-lucide="sun"></i></span>
+        <span>Erkély</span>
+    </li>
+    <li>
+        <span class="amenity-icon"><i data-lucide="maximize"></i></span>
+        <span>40 m²</span>
+    </li>
+    <li>
+        <span class="amenity-icon"><i data-lucide="utensils"></i></span>
+        <span>Felszerelt konyha</span>
+    </li>
+</ul>
+                <div class="description-image">
+
+    <div class="image-container">
+        <img src="hompage images\desc-images\livingroom.jfif" alt="Kép a nappaliról">
+        <p>Nappali</p>
+    </div>
+
+    <div class="image-container">
+        <img src="hompage images\desc-images\kitchen.jfif" alt="Kép a konyháról">
+        <p>Konyha</p>
+    </div>
+
+    <div class="image-container">
+        <img src="hompage images\desc-images\bedroom.jfif" alt="Kép a hálószobáról">
+        <p>Hálószoba</p>
+    </div>
+
+    <div class="image-container">
+        <img src="hompage images\desc-images\bathroom.jfif" alt="Kép a fürdőröl">
+        <p>Fürdő</p>
+    </div>
+
+    <div class="image-container">
+        <img src="hompage images\desc-images\parking.jfif" alt="Kép a parkolórol">
+        <p>Parkoló</p>
+    </div>
+
+    </div>
+            
+
+        </div>
+        <div class="location" id="elhelyezkedes">
+            <h2>Elhelyezkedés</h2>
+            <div class="loc-wrap">
+                <div class="loc-map-box">
+                    <div id="loc-map" aria-label="Térkép az apartmanról és a sétaútvonalakról"></div>
+                </div>
+                <div>
+                    <ul id="loc-list"></ul>
+                    <button id="loc-reset" type="button" hidden>Összes útvonal</button>
+                    
+                </div>
+            </div>
+        </div>
+
+        
+<div class="gallery" id="galeria">
+    <h2>Galéria</h2>
+
+    <div class="gallery-grid">
+        <div class="gallery-item featured">
+            <img src="hompage images/gallery-placeholders/placeholder-01.jpg" alt="Placeholder kép 1">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-02.jpg" alt="Placeholder kép 2">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-03.jpg" alt="Placeholder kép 3">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-04.jpg" alt="Placeholder kép 4">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-05.jpg" alt="Placeholder kép 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-06.jpg" alt="Placeholder kép 6">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-07.jpg" alt="Placeholder kép 7">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-08.jpg" alt="Placeholder kép 8">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-09.jpg" alt="Placeholder kép 9">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-10.jpg" alt="Placeholder kép 10">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-11.jpg" alt="Placeholder kép 11">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-12.jpg" alt="Placeholder kép 12">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-13.jpg" alt="Placeholder kép 13">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-14.jpg" alt="Placeholder kép 14">
+        </div>
+
+        <div class="gallery-item">
+            <img src="hompage images/gallery-placeholders/placeholder-15.jpg" alt="Placeholder kép 15">
+        </div>
+    </div>
+</div>
+
+<section class="reviews" id="velemenyek">
+    <h2>De ne nekünk higgy, hanem a vendégeinknek:</h2>
+    <div class="review-stage" tabindex="0" aria-label="Vendégvélemények, nyílbillentyűkkel lapozható">
+        <div class="review-carousel">
+            <article class="review-item">
+                <span class="review-stars" aria-label="5 csillag az 5-ből">★★★★★</span>
+                <p>A lakás tiszta és jól karbantartott, tágas és kényelmes szobákkal. Nagy erkéllyel. Nagyon közel van a strandhoz. Nagyon ajánlom.</p>
+                <h3 class="guest">
+                    <span>Joanna</span>
+                    <img src="https://flagcdn.com/w40/pl.png" alt="Lengyelország">
+                </h3>
+            </article>
+            <article class="review-item">
+                <span class="review-stars" aria-label="5 csillag az 5-ből">★★★★★</span>
+                <p>Ez a légkondicionált apartman nagy erkéllyel rendelkezik. A fürdőszoba közvetlenül a külön hálószobából érhető el. Közel van a strandhoz, és parkolási lehetőséget kínál egy zárt parkolóban. Nagyon ajánlom.</p>
+                <h3 class="guest">
+                    <span>Wojciech</span>
+                    <img src="https://flagcdn.com/w40/pl.png" alt="Lengyelország">
+                </h3>
+            </article>
+            <article class="review-item">
+                <span class="review-stars" aria-label="4 csillag az 5-ből">★★★★☆</span>
+                <p>Kényelmes ágy, jól felszerelt konyha.</p>
+                <h3 class="guest">
+                    <span>Kata</span>
+                    <img src="https://flagcdn.com/w40/pl.png" alt="Lengyelország">
+                </h3>
+            </article>
+            
+            
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="left-side">
+        <div class="footer-callout">
+            <h1>Ide mennjünk!</h1>
+            <a href="booking.html" class="footer-btn">Foglalj!</a>
+        </div>
+    </div>
+    <div class="right-side">
+        <p><a href="tel:+36706381810">Tel.:+36706381810</a></p>
+        <p><a href="mailto:someone@example.com">Email: info@apartmanunk.hu</a></p>
+        <p><a href="https://maps.app.goo.gl/5sxuUkBuQKNz1R8E7" target="_blank" rel="noopener noreferrer">Siófok, Szent László u. 145-1/11, 8600</a></p>
+        <p>&copy; 2023 Ide menjünk!. Minden jog fenntartva.</p>
+    </div>
+</footer>
+</div>
+
+<dialog class="gallery-lightbox" id="gallery-lightbox" aria-label="Képek nagyítva">
+    <div class="lightbox-content">
+        <button class="lightbox-close" type="button" aria-label="Bezárás">&times;</button>
+        <button class="lightbox-nav lightbox-prev" type="button" aria-label="Előző kép">&#8249;</button>
+        <img class="lightbox-image" src="" alt="">
+        <button class="lightbox-nav lightbox-next" type="button" aria-label="Következő kép">&#8250;</button>
+        <p class="lightbox-counter" aria-live="polite"></p>
+        <p class="lightbox-caption"></p>
+        <div class="lightbox-thumbnails" aria-label="Képek kiválasztása"></div>
+    </div>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="map.js"></script>
+<script src="gallery.js"></script>
+<script src="reviews.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+    lucide.createIcons();
+</script>
+</body>
+</html>
